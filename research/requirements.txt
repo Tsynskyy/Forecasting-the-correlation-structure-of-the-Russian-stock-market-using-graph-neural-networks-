@@ -1,0 +1,11 @@
+moexalgo
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+torch
+torch-geometric
+scipy
+statsmodels
+jupyter
